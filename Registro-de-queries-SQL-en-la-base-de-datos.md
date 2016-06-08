@@ -45,4 +45,4 @@
 
 `ALTER TABLE propiedad ADD INDEX (id_prop);`
 
-`ALTER TABLE propiedad ADD INDEX (id_tipo_prop);
+`ALTER TABLE propiedad ADD INDEX (id_tipo_prop);`
