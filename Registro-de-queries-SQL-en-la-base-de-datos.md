@@ -88,3 +88,10 @@
 `ALTER TABLE propiedad ADD INDEX (id_prop);`
 
 `ALTER TABLE propiedad ADD INDEX (id_tipo_prop);`
+
+`ALTER DATABASE `okeefe_abm` CHARACTER SET utf8 COLLATE utf8_unicode_ci;`
+
+`ALTER TABLE `propiedad_caracteristicas` CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;`
+
+`ALTER TABLE `ubicacionpropiedad` CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;`
+
