@@ -1,6 +1,5 @@
 `UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã¡','á');`
 
-
 `UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã¤','ä');`
 
 `UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã©','é');`
@@ -38,6 +37,10 @@
 `UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€¡','c');`
 
 `UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Â','');`
+
+`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'í“','Ó');`
+
+`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í“','Ó');`
 
 `UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã¤','ä');`
 
