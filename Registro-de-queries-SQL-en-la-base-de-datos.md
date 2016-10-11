@@ -40,6 +40,10 @@
 
 `UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'í“','Ó');`
 
+`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'íš','Ú');`
+
+`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'íš','Ú');`
+
 `UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í“','Ó');`
 
 `UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã¤','ä');`
