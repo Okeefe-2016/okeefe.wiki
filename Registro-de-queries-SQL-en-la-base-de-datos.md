@@ -1,104 +1,281 @@
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã¡','á');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã¡','á');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã¤','ä');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã¤','ä');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã©','é');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã©','é');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'í©','é');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'í©','é');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã³','ó');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã³','ó');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'íº','ú');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'íº','ú');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ãº','ú');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ãº','ú');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã±','ñ');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã±','ñ');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'í‘','Ñ');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'í‘','Ñ');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã','í');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Ã','í');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'â€“','–');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'â€“','–');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€™','\'');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€™','\'');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€¦','...');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€¦','...');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€“','-');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€“','-');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€œ','"');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€œ','"');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€','"');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€','"');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€˜','\'');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€˜','\'');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€¢','-');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€¢','-');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€¡','c');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion,'â€¡','c');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Â','');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'Â','');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'í“','Ó');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'í“','Ó');
 
-`UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'íš','Ú');`
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'íš','Ú');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'íš','Ú');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'Ã¡','á');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í“','Ó');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'Ã¤','ä');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã¤','ä');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'Ã©','é');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã¡','á');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'í©','é');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã©','é');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'Ã³','ó');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í©','é');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'íº','ú');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í‰','é');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'Ãº','ú');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã³','ó');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'Ã±','ñ');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'íº','ú');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'í‘','Ñ');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ãº','ú');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'Ã','í');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã±','ñ');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'â€“','–');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í‘','Ñ');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion,'â€™','\'');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã','í');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion,'â€¦','...');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'â€“','–');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion,'â€“','-');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€™','\'');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion,'â€œ','"');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€¦','...');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion,'â€','"');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€“','-');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion,'â€˜','\'');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€œ','"');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion,'â€¢','-');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€','"');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion,'â€¡','c');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€˜','\'');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'Â','');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€¢','-');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'í“','Ó');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€¡','c');`
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'íš','Ú');
 
-`UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Â','');`
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'Ã¡','á');
 
-`ALTER TABLE ubicacionpropiedad ADD INDEX (id_ubica);`
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'Ã¤','ä');
 
-`ALTER TABLE propiedad ADD INDEX (id_ubica);`
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'Ã©','é');
 
-`ALTER TABLE propiedad ADD INDEX (id_prop);`
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'í©','é');
 
-`ALTER TABLE propiedad ADD INDEX (id_tipo_prop);`
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'Ã³','ó');
 
-`ALTER DATABASE `okeefe_abm` CHARACTER SET utf8 COLLATE utf8_unicode_ci;`
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'íº','ú');
 
-`ALTER TABLE `propiedad_caracteristicas` CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;`
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'Ãº','ú');
 
-`ALTER TABLE `ubicacionpropiedad` CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;`
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'Ã±','ñ');
 
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'í‘','Ñ');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'Ã','í');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'â€“','–');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre,'â€™','\'');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre,'â€¦','...');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre,'â€“','-');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre,'â€œ','"');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre,'â€','"');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre,'â€˜','\'');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre,'â€¢','-');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre,'â€¡','c');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'Â','');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'í“','Ó');
+
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'íš','Ú');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'Ã¡','á');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'Ã¤','ä');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'Ã©','é');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'í©','é');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'Ã³','ó');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'íº','ú');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'Ãº','ú');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'Ã±','ñ');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'í‘','Ñ');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'Ã','í');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'â€“','–');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion,'â€™','\'');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion,'â€¦','...');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion,'â€“','-');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion,'â€œ','"');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion,'â€','"');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion,'â€˜','\'');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion,'â€¢','-');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion,'â€¡','c');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'Â','');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'í“','Ó');
+
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'íš','Ú');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'íš','Ú');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í“','Ó');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã¤','ä');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã¡','á');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã©','é');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í©','é');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í‰','é');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã³','ó');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'íº','ú');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ãº','ú');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã±','ñ');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'í‘','Ñ');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Ã','í');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'â€“','–');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€™','\'');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€¦','...');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€“','-');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€œ','"');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€','"');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€˜','\'');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€¢','-');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido,'â€¡','c');
+
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'Â','');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'íš','Ú');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'í“','Ó');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'Ã¤','ä');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'Ã¡','á');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'Ã©','é');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'í©','é');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'í‰','é');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'Ã³','ó');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'íº','ú');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'Ãº','ú');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'Ã±','ñ');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'í‘','Ñ');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'Ã','í');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'â€“','–');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido,'â€™','\'');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido,'â€¦','...');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido,'â€“','-');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido,'â€œ','"');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido,'â€','"');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido,'â€˜','\'');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido,'â€¢','-');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido,'â€¡','c');
+
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'Â','');
+
+ALTER TABLE ubicacionpropiedad ADD INDEX (id_ubica);
+
+ALTER TABLE propiedad ADD INDEX (id_ubica);
+
+ALTER TABLE propiedad ADD INDEX (id_prop);
+
+ALTER TABLE propiedad ADD INDEX (id_tipo_prop);
+
+ALTER DATABASE `okeefe_abm` CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+
+ALTER TABLE `propiedad_caracteristicas` CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+
+ALTER TABLE Ubicacionpropiedad` CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;
