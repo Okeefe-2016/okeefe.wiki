@@ -337,3 +337,49 @@ UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€¢','-');
 UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€¡','c');
 
 UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'Â','');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'íš','Ú');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'í“','Ó');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'Ã¤','ä');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'Ã¡','á');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'Ã©','é');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'í©','é');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'í‰','é');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'Ã³','ó');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'íº','ú');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'Ãº','ú');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'Ã±','ñ');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'í‘','Ñ');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'Ã','í');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'â€“','–');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€™','\'');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€¦','...');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€“','-');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€œ','"');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€','"');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€˜','\'');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€¢','-');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€¡','c');
+
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'Â','');
