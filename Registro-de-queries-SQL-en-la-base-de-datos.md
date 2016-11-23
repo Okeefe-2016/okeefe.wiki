@@ -279,3 +279,61 @@ ALTER DATABASE `okeefe_abm` CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 ALTER TABLE `propiedad_caracteristicas` CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;
 
 ALTER TABLE Ubicacionpropiedad` CONVERT TO CHARACTER SET utf8 COLLATE utf8_unicode_ci;
+
+ALTER TABLE `caracteristica`   
+  CHANGE `titulo` `titulo` VARCHAR(150) CHARSET utf8 NOT NULL,
+  CHANGE `tipo` `tipo` VARCHAR(11) CHARSET utf8 NULL,
+  CHANGE `comentario` `comentario` CHAR(2) CHARSET utf8 NULL,
+  CHANGE `lista` `lista` VARCHAR(500) CHARSET utf8 NOT NULL,
+  CHARSET=utf8;
+
+  ALTER TABLE `propiedad_caracteristicas`   
+  CHANGE `contenido` `contenido` MEDIUMTEXT CHARSET utf8 NOT NULL,
+  CHANGE `comentario` `comentario` VARCHAR(500) CHARSET utf8 NULL,
+  CHARSET=utf8;
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'íš','Ú');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'í“','Ó');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'Ã¤','ä');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'Ã¡','á');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'Ã©','é');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'í©','é');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'í‰','é');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'Ã³','ó');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'íº','ú');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'Ãº','ú');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'Ã±','ñ');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'í‘','Ñ');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'Ã','í');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'â€“','–');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€™','\'');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€¦','...');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€“','-');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€œ','"');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€','"');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€˜','\'');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€¢','-');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac,'â€¡','c');
+
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'Â','');
