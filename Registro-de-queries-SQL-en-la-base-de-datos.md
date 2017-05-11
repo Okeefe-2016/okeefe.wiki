@@ -383,3 +383,21 @@ UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€¢','-');
 UPDATE caracteristicaemp SET titulo = REPLACE(titulo,'â€¡','c');
 
 UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'Â','');
+
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'ï¿½ï¿½','í');
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'ï¿½ï¿½','í');
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'ï¿½ï¿½','í');
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'ï¿½ï¿½','í');
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'ï¿½ï¿½','í');
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'ï¿½ï¿½','í');
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'ï¿½ï¿½','í');
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'ï¿½ï¿½','í');
+
+UPDATE ubicacionpropiedad SET nombre_ubicacion = REPLACE(nombre_ubicacion ,'ï¿½','ñ');
+UPDATE emprendimiento SET ubicacion = REPLACE(ubicacion ,'ï¿½','ñ');
+UPDATE emprendimiento SET nombre = REPLACE(nombre ,'ï¿½','ñ');
+UPDATE emprendimiento SET descripcion = REPLACE(descripcion ,'ï¿½','ñ');
+UPDATE propiedad_caracteristicas SET contenido = REPLACE(contenido ,'ï¿½','ñ');
+UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'ï¿½','ñ');
+UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'ï¿½','ñ');
+UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'ï¿½','ñ');
