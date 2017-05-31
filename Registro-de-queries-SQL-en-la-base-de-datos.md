@@ -416,3 +416,5 @@ UPDATE emprendimiento_caracteristicas SET contenido = REPLACE(contenido ,'ï¿½
 UPDATE tipocarac SET tipo_carac = REPLACE(tipo_carac ,'ï¿½','ñ');
 
 UPDATE caracteristicaemp SET titulo = REPLACE(titulo ,'ï¿½','ñ');
+
+update propiedad_caracteristicas set contenido = trim(contenido) where id_carac = 303;
